@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valensia Clarins | Portfolio</title>
+    <meta name="description" content="Portfolio of Valensia Clarins, Business Information Systems undergraduate and fullstack developer based in Surabaya, Indonesia.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sage: {
+                50:  '#f5f9f4',
+                100: '#e8f0e6',
+                200: '#d3e3cf',
+                300: '#b5cfb0',
+                400: '#92b58d', /* primary */
+                500: '#779e72',
+                600: '#5e8259',
+                700: '#4a6847',
+                800: '#3b5239',
+                900: '#2b3c2a',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+      * { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-sage-50 text-gray-800 font-sans">
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-tighter text-sage-600">VC.</h1>
+            <div class="space-x-6 hidden md:block">
+                <a href="#about" class="hover:text-sage-600 transition">About</a>
+                <a href="#skills" class="hover:text-sage-600 transition">Skills</a>
+                <a href="#experience" class="hover:text-sage-600 transition">Experience</a>
+                <a href="#projects" class="hover:text-sage-600 transition">Projects</a>
+                <a href="#certificates" class="hover:text-sage-600 transition">Certificates</a>
+                <a href="#contact" class="bg-sage-400 text-sage-900 font-semibold px-4 py-2 rounded-lg hover:bg-sage-500 hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="about" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/3">
+                <div class="w-64 h-64 mx-auto rounded-full border-8 border-white ring-4 ring-sage-200 shadow-xl overflow-hidden">
+                    <img src="./foto.jpg" alt="Valensia Clarins" class="w-full h-full object-cover" style="object-position: 50% 8%;">
+                </div>
+            </div>
+            <div class="md:w-2/3 text-center md:text-left">
+                <h2 class="text-4xl md:text-6xl font-extrabold text-sage-900 mb-4">Valensia Clarins</h2>
+                <p class="text-xl text-sage-600 font-medium mb-6">Business Information Systems Student | Tech Enthusiast</p>
+                <p class="text-gray-600 leading-relaxed max-w-2xl mb-8">
+                    A Business Information Systems undergraduate who is disciplined, honest, and takes full ownership of my work. I've built strong communication skills through student organizations and event committees, including the Student Executive Board (BEM), DevFest, and my role as a laboratory assistant.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <span class="px-4 py-2 bg-sage-200 text-sage-800 rounded-full text-sm font-semibold">GPA: 4.00</span>
+                    <span class="px-4 py-2 bg-sage-200 text-sage-800 rounded-full text-sm font-semibold">Surabaya, Indonesia</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center text-sage-900 mb-12">Technical Skills</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="p-6 bg-sage-50 rounded-2xl border border-sage-100 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-code text-2xl text-sage-500"></i>
+                        <h4 class="font-bold text-lg text-sage-900">Programming Languages</h4>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">JavaScript</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">PHP</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Python</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Java</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Kotlin</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Dart</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Oracle PL/SQL</span>
+                    </div>
+                </div>
+                <div class="p-6 bg-sage-50 rounded-2xl border border-sage-100 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-layer-group text-2xl text-sage-500"></i>
+                        <h4 class="font-bold text-lg text-sage-900">Frameworks &amp; Platforms</h4>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Laravel</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">React</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Electron</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Flutter</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Android</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Oracle APEX</span>
+                    </div>
+                </div>
+                <div class="p-6 bg-sage-50 rounded-2xl border border-sage-100 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-clipboard-list text-2xl text-sage-500"></i>
+                        <h4 class="font-bold text-lg text-sage-900">Business Analysis</h4>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">BRD/PRD Writing</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">User Stories</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">UI Mockups</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">System Flow Diagrams</span>
+                    </div>
+                </div>
+                <div class="p-6 bg-sage-50 rounded-2xl border border-sage-100 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-language text-2xl text-sage-500"></i>
+                        <h4 class="font-bold text-lg text-sage-900">Languages</h4>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">Indonesian (Native)</span>
+                        <span class="px-3 py-1 bg-white border border-sage-200 text-sage-800 rounded-full text-sm font-medium">English (Professional)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-sage-50">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold text-sage-900 mb-8 flex items-center"><i class="fas fa-graduation-cap mr-3 text-sage-500"></i> Education</h3>
+                <div class="space-y-8 border-l-2 border-sage-200 pl-6">
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-400 rounded-full"></div>
+                        <h4 class="font-bold text-lg">Institut Sains dan Teknologi Terpadu Surabaya</h4>
+                        <p class="text-sage-600">Bachelor of Business Information Systems (2023 – Present)</p>
+                        <p class="text-gray-500 mt-2">GPA: 4.00/4.00</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-200 rounded-full"></div>
+                        <h4 class="font-bold text-lg">SMAK St. Louis 1 Surabaya</h4>
+                        <p class="text-sage-600">Natural Sciences (2020 – 2023)</p>
+                        <p class="text-gray-500 mt-2">Final Grade: 90.90</p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-bold text-sage-900 mt-16 mb-8 flex items-center"><i class="fas fa-users mr-3 text-sage-500"></i> Organizational Experience</h3>
+                <div class="space-y-8 border-l-2 border-sage-200 pl-6">
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-400 rounded-full"></div>
+                        <h4 class="font-bold text-lg">Treasurer</h4>
+                        <p class="text-sage-600">Student Executive Board (BEM), ISTTS • 2024 – 2025</p>
+                        <ul class="list-disc ml-4 mt-2 text-gray-600 text-sm">
+                            <li>Managed the Student Executive Board's finances.</li>
+                            <li>Prepared regular, transparent financial reports.</li>
+                        </ul>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-200 rounded-full"></div>
+                        <h4 class="font-bold text-lg">Workshop Facilitator</h4>
+                        <p class="text-sage-600">DevFest 2025 • 2025</p>
+                        <ul class="list-disc ml-4 mt-2 text-gray-600 text-sm">
+                            <li>Coordinated the event's workshop sessions.</li>
+                            <li>Assisted and mentored workshop participants.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-2xl font-bold text-sage-900 mb-8 flex items-center"><i class="fas fa-briefcase mr-3 text-sage-500"></i> Work Experience</h3>
+                <div class="space-y-8 border-l-2 border-sage-200 pl-6">
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-400 rounded-full"></div>
+                        <h4 class="font-bold text-lg">Fullstack Developer Intern</h4>
+                        <p class="text-sage-600">PT. Japfa Food Indonesia, IT Downstream • Feb 2026 – Jul 2026</p>
+                        <ul class="list-disc ml-4 mt-2 text-gray-600 text-sm space-y-1">
+                            <li>Developed and debugged features of a Warehouse Management System (WMS) built on Oracle APEX, including PL/SQL triggers and procedures for stock adjustment transactions.</li>
+                            <li>Developed the frontend of the company's Android mobile applications using Java in Android Studio.</li>
+                            <li>Wrote Business Requirements Documents (BRD) and Product Requirements Documents (PRD) for WMS features such as Cycle Count, Load to Truck, and Handover printing, including user stories, UI mockups, and system flow diagrams.</li>
+                        </ul>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-200 rounded-full"></div>
+                        <h4 class="font-bold text-lg">Permanent Laboratory Assistant</h4>
+                        <p class="text-sage-600">Institut Sains dan Teknologi Terpadu Surabaya • 2025 – Present</p>
+                        <ul class="list-disc ml-4 mt-2 text-gray-600 text-sm space-y-1">
+                            <li>Managed the delivery of practicum sessions.</li>
+                            <li>Wrote practicum manuals and course materials.</li>
+                            <li>Mentored students and graded their practicum work.</li>
+                        </ul>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 w-4 h-4 bg-sage-200 rounded-full"></div>
+                        <h4 class="font-bold text-lg">Part-time Laboratory Assistant</h4>
+                        <p class="text-sage-600">Institut Sains dan Teknologi Terpadu Surabaya • 2024 – 2025</p>
+                        <ul class="list-disc ml-4 mt-2 text-gray-600 text-sm space-y-1">
+                            <li>Kept practicum sessions orderly and running smoothly.</li>
+                            <li>Mentored students and graded their practicum work.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold text-sage-900 mb-4">Projects</h3>
+                <p class="text-gray-500">A selection of things I've built.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <a href="https://github.com/5val/proyek_lms_aplin" target="_blank" rel="noopener" class="group bg-sage-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-48 bg-sage-100 overflow-hidden">
+                        <img src="https://picperf.io/https://laravelnews.s3.amazonaws.com/images/laravel-featured.png" alt="Learning Management System" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Learning Management System</h4>
+                        <p class="text-gray-600 text-sm mb-4">A web-based platform for managing, delivering, and tracking learning. Lecturers can create class meetings, share course materials, and monitor student progress efficiently.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-200 text-sage-800 rounded">Laravel</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-100 text-sage-700 rounded">SQL</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://github.com/5val/proyek_kpi_fai.git" target="_blank" rel="noopener" class="group bg-sage-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-48 bg-sage-100 overflow-hidden">
+                        <img src="https://picperf.io/https://laravelnews.s3.amazonaws.com/images/laravel-featured.png" alt="Key Performance Indicator System" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Key Performance Indicator System</h4>
+                        <p class="text-gray-600 text-sm mb-4">A data-driven web platform for monitoring campus performance in real time. Beyond quantitative scores, it also captures qualitative feedback through a complaint system.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-200 text-sage-800 rounded">Laravel</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-100 text-sage-700 rounded">SQL</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://github.com/orangkeren111/projectACSsusah" target="_blank" rel="noopener" class="group bg-sage-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-48 bg-sage-100 overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-oJmIkXxU7ZTDixkQ6q1t2iH9mDa5jrPEdQ&s" alt="Family Financial Management System" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Family Financial Management System</h4>
+                        <p class="text-gray-600 text-sm mb-4">An all-in-one desktop app that helps families plan budgets, record transactions, and generate financial reports.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-200 text-sage-800 rounded">React + Electron</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-100 text-sage-700 rounded">SQL</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://github.com/5val/proyek_mad" target="_blank" rel="noopener" class="group bg-sage-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-48 bg-sage-100 overflow-hidden">
+                        <img src="https://cdn.freebiesupply.com/logos/thumbs/2x/kotlin-2-logo.png" alt="Online Course Management System" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Online Course Management System</h4>
+                        <p class="text-gray-600 text-sm mb-4">A mobile platform where users can enroll in, access, and complete online courses, complete with learning materials and quizzes for assessment.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-200 text-sage-800 rounded">Kotlin</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-100 text-sage-700 rounded">Laravel</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://github.com/5val/hadir-in-staff-app-flutter" target="_blank" rel="noopener" class="group bg-sage-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-48 bg-sage-100 overflow-hidden">
+                        <img src="./flutter_logo.png" alt="Employee Attendance App" class="w-full h-full object-contain p-6 group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Employee Attendance App</h4>
+                        <p class="text-gray-600 text-sm mb-4">A mobile app that lets employees clock in and out and keep track of their daily attendance.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-200 text-sage-800 rounded">Flutter</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://github.com/5val/sms_ptrap_fe" target="_blank" rel="noopener" class="group bg-sage-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-48 bg-sage-100 overflow-hidden">
+                        <img src="./flutter_logo.png" alt="Service Management System" class="w-full h-full object-contain p-6 group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Service Management System</h4>
+                        <p class="text-gray-600 text-sm mb-4">A company service management app for handling and tracking service requests across the organization.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs font-bold px-2 py-1 bg-sage-200 text-sage-800 rounded">Flutter</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="py-20 bg-sage-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold text-sage-900 mb-4">Certificates</h3>
+                <p class="text-gray-500">Credentials that back up my skills and learning.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition border border-sage-100">
+                    <div class="aspect-[4/3] bg-sage-100 rounded-lg mb-4 overflow-hidden border border-sage-100">
+                        <img src="sertif_aws.jpg" alt="AWS Academy Introduction to Cloud certificate" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-lg text-gray-900">AWS Academy Introduction to Cloud: Semester 1</h4>
+                    <p class="text-sage-600 text-sm font-medium">AWS Academy • August 2022</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition border border-sage-100">
+                    <div class="aspect-[4/3] bg-sage-100 rounded-lg mb-4 overflow-hidden border border-sage-100">
+                        <img src="sertif_dicoding_python.jpg" alt="Dicoding Python certificate" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-lg text-gray-900">Memulai Pemrograman dengan Python</h4>
+                    <p class="text-sage-600 text-sm font-medium">Dicoding • October 2023</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition border border-sage-100">
+                    <div class="aspect-[4/3] bg-sage-100 rounded-lg mb-4 overflow-hidden border border-sage-100">
+                        <img src="sertif_nvidia.jpg" alt="NVIDIA Fundamentals of Deep Learning certificate" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-lg text-gray-900">Fundamentals of Deep Learning</h4>
+                    <p class="text-sage-600 text-sm font-medium">NVIDIA • March 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 bg-sage-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-8">Get in Touch</h3>
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-12">
+                <a href="mailto:valensiaclarins555@gmail.com" class="flex items-center justify-center gap-3 hover:text-sage-300 transition">
+                    <i class="fas fa-envelope text-2xl text-sage-400"></i>
+                    <span>valensiaclarins555@gmail.com</span>
+                </a>
+                <a href="tel:+6285159206695" class="flex items-center justify-center gap-3 hover:text-sage-300 transition">
+                    <i class="fas fa-phone text-2xl text-sage-400"></i>
+                    <span>+62 851-5920-6695</span>
+                </a>
+                <div class="flex items-center justify-center gap-3">
+                    <i class="fas fa-map-marker-alt text-2xl text-sage-400"></i>
+                    <span>Surabaya, Indonesia</span>
+                </div>
+            </div>
+            <hr class="border-sage-800 mb-8">
+            <p class="text-sage-300 text-sm">&copy; 2026 Valensia Clarins. Built with care.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
